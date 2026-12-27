@@ -1,6 +1,6 @@
 
 
-https://github.com/user-attachments/assets/529bba36-4612-4eec-8e79-1ad939fd2735
+[Xem video giới thiệu (55 giây)](Release_Kit_video-explainer_16x9.mp4)
 
 
 Một key visual. Thử chất liệu, giữ nhận diện, tạo bộ ảnh và kiểm tra trước khi xuất.
